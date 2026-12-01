@@ -1,0 +1,67 @@
+{
+  "titulo_capitulo": "CAPÍTULO 2 — REFERENCIAL TEÓRICO: AGENTES DE INTELIGÊNCIA ARTIFICIAL E PROCESSO JUDICIAL ELETRÔNICO",
+  "epigrafe": {
+    "texto": "A inserção de algoritmos no fluxo decisório altera a topologia do ato processual, exigindo nova teoria da imputação.",
+    "autoria": "Nunes (2022, p. 113)"
+  },
+  "secoes": [
+    {
+      "nivel": 2,
+      "numero": "2.1",
+      "titulo": "Da inteligência artificial ao agente: uma definição operacional",
+      "paragrafos": [
+        {
+          "tipo": "vinheta",
+          "conteudo": "Numa quinta-feira pela manhã, na secretaria de uma vara criminal de comarca de entrância inicial, a analista termina a triagem de quarenta e duas petições recebidas no plantão da véspera. Trinta e oito são juntadas de procuração, manifestações sobre intimações, comunicações de cumprimento. Quatro pedem ação imediata: dois habeas corpus, uma cautelar urgente, uma representação por prisão preventiva. A diferença entre as quatro e as outras trinta e oito é o que ela aprendeu, em uma década, a reconhecer no segundo parágrafo de cada peça."
+        },
+        {
+          "tipo": "texto",
+          "conteudo": "A pesquisa que se segue se ocupa, precisamente, dessa fronteira: o que pode ser delegado a um agente de inteligência artificial, o que deve permanecer com o servidor humano, e o que se ganha quando o desenho dessa cooperação é feito com método. Antes, porém, é preciso fixar com clareza o que se entende, neste trabalho, por agente — termo cujo emprego, na literatura jurídica, ainda oscila entre o popular e o técnico."
+        },
+        {
+          "tipo": "texto",
+          "conteudo": "Adota-se aqui a definição consagrada por Russell e Norvig (2021), segundo a qual um agente é um sistema computacional que percebe o ambiente, delibera com base em objetivos pré-definidos e executa ações sobre esse mesmo ambiente, podendo aprender com a experiência. A definição, em sua aparente simplicidade, contém os três núcleos que importam à análise jurídica: percepção, deliberação e ação."
+        },
+        {
+          "tipo": "citacao_longa",
+          "conteudo": "Um agente é qualquer entidade que pode ser vista como percebendo seu ambiente através de sensores e atuando sobre esse ambiente através de atuadores. [...] Agentes racionais são aqueles que, para cada sequência de percepções, escolhem a ação que maximiza a medida de desempenho esperada (RUSSELL; NORVIG, 2021, p. 36, tradução nossa)."
+        },
+        {
+          "tipo": "texto",
+          "conteudo": "Transposta ao contexto do Processo Judicial Eletrônico (PJe), essa definição ganha contornos concretos. O ambiente do agente é o sistema processual eletrônico — com suas tabelas processuais unificadas, suas peças em formato textual e seus prazos calculáveis. A percepção corresponde à leitura de petições, despachos e movimentos. A deliberação, à classificação dessas peças e à decisão sobre roteamento, urgência ou produção de minuta. A ação, à efetivação no sistema — protocolar uma juntada, gerar um rascunho de despacho, alertar o servidor humano sobre prazo crítico."
+        }
+      ]
+    },
+    {
+      "nivel": 2,
+      "numero": "2.2",
+      "titulo": "IA preditiva, generativa e agêntica: três paradigmas em diálogo",
+      "paragrafos": [
+        {
+          "tipo": "texto",
+          "conteudo": "A literatura técnica recente costuma distinguir três paradigmas de aplicação da inteligência artificial, com importância argumentativa para a presente dissertação. O quadro a seguir sintetiza essa distinção e suas projeções sobre o Judiciário."
+        },
+        {
+          "tipo": "quadro",
+          "titulo": "Quadro 1 — Paradigmas de IA aplicados ao Poder Judiciário",
+          "linhas": [
+            ["Paradigma", "Função primária", "Exemplo no Judiciário"],
+            ["Preditiva", "Classifica e prevê padrões", "Vitor (STF) — classificação de RE por tema"],
+            ["Generativa", "Produz texto, imagem, código", "LLM minutando rascunho de despacho"],
+            ["Agêntica", "Orquestra ações no ambiente", "Agente que tria, minuta e protocola no PJe"]
+          ],
+          "fonte": "Elaboração do autor (2026), com base em Russell e Norvig (2021) e Wooldridge (2009)."
+        },
+        {
+          "tipo": "texto",
+          "conteudo": "A IA agêntica, foco central deste trabalho, subsume as duas anteriores: o agente típico contemporâneo embute um modelo de linguagem grande como núcleo deliberativo, conectado a ferramentas que executam ações no PJe. É essa orquestração — e não a geração isolada de texto — que abre, simultaneamente, a oportunidade operacional e o problema de governança que esta dissertação se propõe a enfrentar."
+        }
+      ]
+    }
+  ],
+  "referencias_capitulo": [
+    "NUNES, Dierle. Inteligência artificial e processo. In: ROQUE, Andre Vasconcelos (org.). Inteligência artificial no direito. São Paulo: Thomson Reuters, 2022. p. 95-128.",
+    "RUSSELL, Stuart; NORVIG, Peter. Artificial intelligence: a modern approach. 4. ed. Hoboken: Pearson, 2021.",
+    "WOOLDRIDGE, Michael. An introduction to multiagent systems. 2. ed. Chichester: John Wiley & Sons, 2009."
+  ]
+}

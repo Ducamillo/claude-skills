@@ -1,0 +1,69 @@
+{
+  "titulo_capitulo": "CAPÍTULO 2 — REFERENCIAL TEÓRICO: APRENDIZAGEM E TECNOLOGIA EDUCACIONAL",
+  "epigrafe": {
+    "texto": "Não há docência sem discência, as duas se explicam e seus sujeitos, apesar das diferenças que os conotam, não se reduzem à condição de objeto um do outro.",
+    "autoria": "Freire (2002, p. 23)"
+  },
+  "secoes": [
+    {
+      "nivel": 2,
+      "numero": "2.1",
+      "titulo": "Pressupostos sobre aprendizagem",
+      "paragrafos": [
+        {
+          "tipo": "vinheta",
+          "conteudo": "Numa terça-feira de fevereiro, na sala de 1º ano de uma escola pública de bairro periférico, a professora distribui atividades impressas pela décima vez na semana. Quatro alunos não trazem material; outros três já decoraram cada exercício e respondem em silêncio, sem entender; o restante avança em ritmos absolutamente desiguais. A professora sabe disso e segue. A pesquisa que se apresenta a seguir parte exatamente da tensão silenciosa entre o que se planeja em currículo e o que se ensina em sala."
+        },
+        {
+          "tipo": "texto",
+          "conteudo": "A discussão sobre aprendizagem mediada por tecnologia exige, antes, posicionamento claro sobre o que se entende por aprender. Esta dissertação adota concepção sociointeracionista, que compreende a aprendizagem como processo socialmente situado, mediado pela linguagem e pela cultura, no qual o sujeito constrói sentidos em interação com o outro e com o ambiente (VYGOTSKY, 1991)."
+        },
+        {
+          "tipo": "texto",
+          "conteudo": "Essa escolha não é trivial. Concepções condutistas tendem a tratar a tecnologia como reforço de comportamentos isolados, enquanto concepções construtivistas individualistas a veem como ambiente para descoberta autônoma. A perspectiva sociointeracionista, por sua vez, demanda que se examine sempre quem media, com quem se aprende e em que contexto cultural (FREIRE, 2002; CHARLOT, 2000)."
+        },
+        {
+          "tipo": "citacao_longa",
+          "conteudo": "Aquilo que a criança consegue fazer com a ajuda dos outros poderia ser, de alguma maneira, muito mais indicativo de seu desenvolvimento mental do que aquilo que consegue fazer sozinha (VYGOTSKY, 1991, p. 97)."
+        },
+        {
+          "tipo": "texto",
+          "conteudo": "A noção de zona de desenvolvimento proximal, ainda que cunhada décadas antes da popularização das tecnologias digitais, oferece chave de leitura particularmente fértil para se pensar o papel mediador de recursos digitais. O outro mediador, na perspectiva contemporânea, pode ser também um par mais experiente, um professor a distância, um tutor inteligente — e, mais recentemente, um agente baseado em inteligência artificial."
+        }
+      ]
+    },
+    {
+      "nivel": 2,
+      "numero": "2.2",
+      "titulo": "Tipologia de mediações tecnológicas em sala de aula",
+      "paragrafos": [
+        {
+          "tipo": "texto",
+          "conteudo": "A literatura recente distingue, de modo recorrente, três grandes tipos de mediação tecnológica no ambiente escolar, com implicações pedagógicas distintas para o desenho da aula. O quadro a seguir sintetiza essa distinção."
+        },
+        {
+          "tipo": "quadro",
+          "titulo": "Quadro 1 — Tipologia de mediações tecnológicas educacionais",
+          "linhas": [
+            ["Tipo de mediação", "Característica", "Exemplo"],
+            ["Substitutiva", "Reproduz prática anterior em meio digital", "Slide no lugar do quadro de giz"],
+            ["Ampliada", "Acrescenta funcionalidade não disponível antes", "Simulação interativa de fenômeno"],
+            ["Transformativa", "Reconfigura a própria prática pedagógica", "Aprendizagem por projetos colaborativos online"]
+          ],
+          "fonte": "Elaboração do autor (2026), com base em Puentedura (2014) e Coll (2018)."
+        },
+        {
+          "tipo": "texto",
+          "conteudo": "Esta dissertação se ocupa, especificamente, das mediações dos dois últimos tipos — ampliadas e transformativas — por compreender que a primeira, ainda que predominante na rede investigada, não desafia o modelo pedagógico tradicional e, portanto, oferece menor potencial de contribuição para o problema enunciado no Capítulo 1."
+        }
+      ]
+    }
+  ],
+  "referencias_capitulo": [
+    "CHARLOT, Bernard. Da relação com o saber: elementos para uma teoria. Porto Alegre: Artmed, 2000.",
+    "COLL, César. Aprender e ensinar com as tecnologias da informação e da comunicação. Porto Alegre: Penso, 2018.",
+    "FREIRE, Paulo. Pedagogia da autonomia: saberes necessários à prática educativa. 25. ed. São Paulo: Paz e Terra, 2002.",
+    "PUENTEDURA, Ruben. SAMR: a model for technology integration. Hippasus, 2014.",
+    "VYGOTSKY, Lev S. A formação social da mente. 4. ed. São Paulo: Martins Fontes, 1991."
+  ]
+}
